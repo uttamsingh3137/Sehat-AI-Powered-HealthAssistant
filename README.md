@@ -1,4 +1,4 @@
-# Demo Video : https://drive.google.com/file/d/120gb5LUXdvzvDbBPK-KprAgOCHs9qLRC/view?usp=sharing
+
 # 🧠 Sehat – Your Friendly Digital Health Buddy 🩺
 
 > “Sehat hai toh sab kuch hai!”  
@@ -79,84 +79,9 @@ Your mind matters too. Includes:
 ![Image](https://drive.google.com/uc?export=view&id=19UPWDicqKUNe1lg4YTtVW7_VOoaF9drF)
 ![Image](https://drive.google.com/uc?export=view&id=16WTLRo52qOeeQh620V4p7cP0IeWONYa2)
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js (v16 or higher)
-- MongoDB (local or Atlas)
-- API keys for Gemini, Cloudinary, Pinata, and Telegram Bot
-- Git
-
-### Installation
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/your-username/sehat.git
-   ```
-2. Install backend dependencies:
-   ```bash
-   cd backend
-   npm install
-   ```
-3. Install frontend dependencies:
-   ```bash
-   cd ../frontend
-   npm install
-   ```
-4. Create `.env` files:
-   - In `backend/`, add:
-     ```
-     MONGODB_URI=your_mongodb_uri
-     JWT_SECRET=your_jwt_secret
-     GEMINI_API_KEY=your_gemini_api_key
-     CLOUDINARY_URL=your_cloudinary_url
-     PINATA_API_KEY=your_pinata_api_key
-     TELEGRAM_BOT_TOKEN=your_telegram_bot_token
-     ```
-   - In `frontend/`, add:
-     ```
-      VITE_CLOUDINARY_UPLOAD_PRESET
-      VITE_CLOUDINARY_CLOUD_NAME
-      VITE_GOOGLE_MAPS_API_KEY
-     ```
-5. Run the backend:
-   ```bash
-   cd backend
-   npm run dev
-   ```
-6. Run the Telegram bot:
-   ```bash
-   npx nodemon utils/bot.js
-   ```
-7. Run the frontend:
-   ```bash
-   cd frontend
-   npm run dev
-   ```
-
----
-
-## 📂 Folder Structure
-```
-sehat/
-├── backend/
-│   ├── models/          # MongoDB schemas
-│   ├── routes/         # API routes
-│   ├── controllers/    # Route handlers
-│   └── utils/          # Telegram bot & utilities
-├── frontend/
-│   ├── components/     # Reusable React components
-│   ├── pages/          # Page components
-│   ├── store/          # Zustand state management
-│   └── assets/         # Static files (images, etc.)
-```
-
----
-
----
-
 ## 🧑‍💻 Author
-**Mahi Singh**  
-🎓 Pre-final year @ Visvesvaraya Technological University  
+**Uttam Singh**  
+🎓 Final year @ ABES Institute of Technology  
 
 ---
 
